@@ -1,0 +1,289 @@
+/* FlightSettings.css */
+
+/* Desktop 1920px+ - скрыт */
+.flight-settings-closed,
+.flight-settings-open {
+    display: none;
+}
+
+/* ===== ПЛАНШЕТ 768px ===== */
+@media (max-width: 768px) {
+    /* ЗАКРЫТОЕ СОСТОЯНИЕ */
+    .flight-settings-closed {
+        position: absolute;
+        width: 695px;
+        height: 44px;
+        top: 157px;
+        left: 36px !important;
+        background: #4E148C;
+        border-radius: 10px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        z-index: 15;
+    }
+    
+    .flight-settings-closed-content {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .flight-settings-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #F7F9F7;
+        width: 378px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    /* ОТКРЫТОЕ СОСТОЯНИЕ */
+    .flight-settings-open {
+        position: absolute;
+        width: 695px;
+        top: 157px; /* Та же позиция, что и закрытое состояние */
+        left: 36px !important;
+        background: #4E148C;
+        border-radius: 10px;
+        padding: 20px;
+        display: block;
+        z-index: 20;
+    }
+    
+    /* Заголовок в открытом состоянии */
+    .flight-settings-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 25px;
+        cursor: pointer;
+        padding-bottom: 15px;
+        border-bottom: 1px solid rgba(247, 249, 247, 0.2);
+    }
+    
+    .flight-settings-header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .flight-settings-header-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #F7F9F7;
+        flex-grow: 1;
+    }
+    
+    .flight-settings-header-right {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        flex-shrink: 0;
+    }
+    
+    .flight-settings-open-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #F7F9F7;
+    }
+    
+    .flight-settings-arrow {
+        width: 20px;
+        height: 12.13px;
+        transition: transform 0.3s ease;
+    }
+    
+    .flight-settings-arrow.rotated {
+        transform: rotate(180deg);
+    }
+    
+    /* Контент с фильтрами */
+    .flight-settings-content {
+        display: flex;
+        gap: 60px; /* Уменьшил отступ между колонками */
+        cursor: default;
+    }
+    
+    .flight-settings-section {
+        flex: 1;
+    }
+    
+    .flight-settings-title {
+        font-family: 'Inter', sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #F7F9F7;
+        margin-bottom: 20px;
+    }
+    
+    .companies-section .flight-settings-title {
+        margin-left: 4px;
+    }
+    
+    .connections-section .flight-settings-title {
+        margin-left: 12px;
+    }
+    
+    .flight-settings-option {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+    
+    .companies-section .flight-settings-option {
+        margin-left: 4px;
+    }
+    
+    .connections-section .flight-settings-option {
+        margin-left: 12px;
+    }
+    
+    .flight-settings-checkbox-circle {
+        width: 21px;
+        height: 21px;
+        border-radius: 50%;
+        border: 1px solid #F7F9F7;
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+        flex-shrink: 0;
+    }
+    
+    .flight-settings-checkbox-circle-inner {
+        width: 17px;
+        height: 17px;
+        border-radius: 50%;
+        background-color: #F7F9F7;
+    }
+    
+    .flight-settings-checkbox-square {
+        width: 21px;
+        height: 21px;
+        border-radius: 4px;
+        border: 1px solid #F7F9F7;
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+    
+    .flight-settings-checkmark {
+        width: 24px;
+        height: 16px;
+        object-fit: contain;
+    }
+    
+    .flight-settings-option-text {
+        font-family: 'Inter', sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #F7F9F7;
+    }
+}
+
+/* ===== МОБИЛЬНЫЙ 430px ===== */
+@media (max-width: 430px) {
+    /* ЗАКРЫТОЕ СОСТОЯНИЕ */
+    .flight-settings-closed {
+        width: 400px;
+        height: 38px;
+        top: 163px;
+        left: 15px !important;
+        padding: 0 15px;
+    }
+    
+    .flight-settings-closed-content {
+        justify-content: space-between;
+    }
+    
+    .flight-settings-text {
+        font-size: 12px;
+        width: 300px; /* Увеличил ширину для текста */
+        white-space: normal;
+        line-height: 1.2;
+    }
+    
+    .flight-settings-open-text {
+        display: none;
+    }
+    
+    /* ОТКРЫТОЕ СОСТОЯНИЕ */
+    .flight-settings-open {
+        width: 400px;
+        top: 163px; /* Та же позиция, что и закрытое состояние */
+        left: 15px !important;
+        padding: 15px;
+    }
+    
+    .flight-settings-header {
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        gap: 10px;
+    }
+    
+    .flight-settings-header-left {
+        width: auto;
+        flex-grow: 1;
+    }
+    
+    .flight-settings-header-text {
+        font-size: 12px;
+        width: 300px; /* Увеличил ширину для текста */
+        white-space: normal;
+        line-height: 1.2;
+    }
+    
+    .flight-settings-header-right {
+        flex-shrink: 0;
+    }
+    
+    .flight-settings-content {
+        display: flex;
+        flex-direction: row; /* Изменил на row для мобильного */
+        gap: 30px; /* Уменьшил отступ между колонками */
+        cursor: default;
+    }
+    
+    .flight-settings-section {
+        flex: 1;
+    }
+    
+    .flight-settings-title {
+        font-size: 18px;
+        margin-bottom: 15px;
+        margin-left: 0 !important;
+    }
+    
+    .flight-settings-option {
+        margin-bottom: 15px;
+        margin-left: 0 !important;
+    }
+    
+    .flight-settings-option-text {
+        font-size: 14px;
+    }
+}

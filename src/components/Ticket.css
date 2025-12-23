@@ -1,0 +1,226 @@
+/* Ticket.css */
+.ticket-container {
+    position: relative;
+    border-radius: 10px;
+    background: #E8EBF2;
+    margin-bottom: 20px;
+}
+
+.ticket-price,
+.ticket-direction,
+.ticket-time,
+.ticket-duration-label,
+.ticket-duration,
+.ticket-transfers-label,
+.ticket-transfers,
+.ticket-logo {
+    position: absolute;
+}
+
+.ticket-price {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4E148C;
+}
+
+.ticket-direction,
+.ticket-duration-label,
+.ticket-transfers-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #858AE3;
+}
+
+.ticket-time,
+.ticket-duration,
+.ticket-transfers {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4E148C;
+}
+
+.ticket-logo img {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+}
+
+/* ===== ДЕСКТОП 1920px+ ===== */
+.ticket-container {
+    width: 727px;
+    height: 174px;
+}
+
+.ticket-price {
+    top: 38px;
+    left: 39px;
+    font-size: 32px;
+}
+
+.ticket-direction {
+    top: 102px;
+    left: 39px;
+    font-size: 16px;
+}
+
+.ticket-time {
+    top: 130px;
+    left: 39px;
+    font-size: 16px;
+}
+
+.ticket-duration-label {
+    top: 102px;
+    left: 303px;
+    font-size: 16px;
+}
+
+.ticket-duration {
+    top: 130px;
+    left: 303px;
+    font-size: 16px;
+}
+
+.ticket-transfers-label {
+    top: 102px;
+    left: 538px;
+    font-size: 16px;
+}
+
+.ticket-transfers {
+    top: 130px;
+    left: 538px;
+    font-size: 16px;
+}
+
+.ticket-logo.pobeda {
+    top: 32px;
+    left: 524px;
+    width: 160px;
+    height: 26px;
+}
+
+.ticket-logo.red-wings {
+    top: 27px;
+    left: 507px;
+    width: 180px;
+    height: 51px;
+}
+
+.ticket-logo.s7-airlines {
+    top: 30px;
+    left: 530px;
+    width: 143px;
+    height: 46px;
+}
+
+/* ===== ПЛАНШЕТ 768px ===== */
+@media (max-width: 768px) {
+    .ticket-container {
+        width: 695px !important;
+        height: 174px !important;
+    }
+    
+    .ticket-price {
+        left: 23px;
+    }
+    
+    .ticket-direction {
+        left: 23px;
+    }
+    
+    .ticket-time {
+        left: 23px;
+    }
+    
+    .ticket-duration-label {
+        left: 287px;
+    }
+    
+    .ticket-duration {
+        left: 287px;
+    }
+    
+    .ticket-transfers-label {
+        left: 522px;
+    }
+    
+    .ticket-transfers {
+        left: 522px;
+    }
+    
+    .ticket-logo.pobeda {
+        left: 508px;
+    }
+    
+    .ticket-logo.red-wings {
+        left: 491px;
+    }
+    
+    .ticket-logo.s7-airlines {
+        left: 514px;
+    }
+}
+
+/* ===== МОБИЛЬНЫЙ 430px ===== */
+@media (max-width: 430px) {
+    .ticket-container {
+        width: 400px !important;
+        height: 174px !important;
+    }
+    
+    .ticket-price {
+        left: 23px;
+    }
+    
+    .ticket-direction {
+        left: 23px;
+    }
+    
+    .ticket-time {
+        left: 23px;
+    }
+    
+    .ticket-duration-label {
+        left: 157px;
+    }
+    
+    .ticket-duration {
+        left: 157px;
+    }
+    
+    .ticket-transfers-label {
+        left: 274px;
+    }
+    
+    .ticket-transfers {
+        left: 274px;
+    }
+    
+    .ticket-logo.pobeda {
+        top: 48px;
+        left: 254px;
+        width: 118px;
+        height: 19px;
+    }
+    
+    .ticket-logo.red-wings {
+        top: 43px;
+        left: 237px;
+        width: 138px;
+        height: 44px;
+    }
+    
+    .ticket-logo.s7-airlines {
+        top: 46px;
+        left: 260px;
+        width: 101px;
+        height: 41px;
+    }
+}

@@ -1,0 +1,74 @@
+/* CompanyFilter.css */
+.company-filter-container {
+    position: absolute;
+    border-radius: 10px;
+    background: #E8EBF2;
+    padding: 20px;
+    z-index: 5;
+}
+
+.company-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #4E148C;
+    margin-bottom: 20px;
+}
+
+.company-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.company-option:hover {
+    opacity: 0.8;
+}
+
+.company-checkbox {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    border: 1px solid #4E148C;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E8EBF2;
+    flex-shrink: 0;
+}
+
+.company-checkmark {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background-color: #4E148C;
+}
+
+.company-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #858AE3;
+}
+
+/* Desktop 1920px+ */
+.company-filter-container {
+    width: 272px;
+    height: 198px;
+    top: 490px;
+    left: 277px;
+}
+
+/* Tablet 768px и Mobile 430px - скрыт, показывается FlightSettings */
+@media (max-width: 768px) {
+    .company-filter-container {
+        display: none !important;
+    }
+}

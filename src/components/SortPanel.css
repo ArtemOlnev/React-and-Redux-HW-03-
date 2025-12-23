@@ -1,0 +1,118 @@
+/* SortPanel.css */
+.sort-panel-container {
+    position: absolute;
+    display: flex;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.sort-panel-button {
+    border: 1px solid #4E148C;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    outline: none;
+    background-color: #F7F9F7;
+    color: #4E148C;
+}
+
+.sort-panel-button.active {
+    background-color: #4E148C;
+    color: #F7F9F7;
+}
+
+.sort-panel-button:not(:first-child) {
+    margin-left: -1px;
+}
+
+.sort-panel-button:first-child {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.sort-panel-button:last-child {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+/* ===== ДЕСКТОП 1920px+ ===== */
+.sort-panel-container {
+    width: 727px;
+    height: 55px;
+    top: 185px;
+    left: 598px;
+}
+
+.sort-panel-button {
+    font-size: 16px;
+    height: 55px;
+}
+
+.sort-panel-button:nth-child(1) {
+    width: 242px;
+}
+
+.sort-panel-button:nth-child(2) {
+    width: 243px;
+}
+
+.sort-panel-button:nth-child(3) {
+    width: 242px;
+}
+
+/* ===== ПЛАНШЕТ 768px ===== */
+@media (max-width: 768px) {
+    .sort-panel-container {
+        width: 695px;
+        height: 55px;
+        top: 92px;
+        left: 36px; /* ИСПРАВЛЕНО: было 37px */
+    }
+    
+    .sort-panel-button {
+        font-size: 16px;
+        height: 55px;
+    }
+    
+    .sort-panel-button:nth-child(1) {
+        width: 230px;
+    }
+    
+    .sort-panel-button:nth-child(2) {
+        width: 233px;
+    }
+    
+    .sort-panel-button:nth-child(3) {
+        width: 230px;
+    }
+}
+
+/* ===== МОБИЛЬНЫЙ 430px ===== */
+@media (max-width: 430px) {
+    .sort-panel-container {
+        width: 400px;
+        height: 42px;
+        top: 109px;
+        left: 15px; /* ИСПРАВЛЕНО: было 16px */
+    }
+    
+    .sort-panel-button {
+        font-size: 14px;
+        height: 42px;
+    }
+    
+    .sort-panel-button:nth-child(1) {
+        width: 130px;
+    }
+    
+    .sort-panel-button:nth-child(2) {
+        width: 134px;
+    }
+    
+    .sort-panel-button:nth-child(3) {
+        width: 133px;
+    }
+}

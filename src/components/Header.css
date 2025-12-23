@@ -1,0 +1,25 @@
+/* Header.css */
+.header-container {
+    position: absolute;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #4E148C;
+}
+
+/* Desktop 1920px+ */
+.header-container {
+    width: 238px;
+    height: 29px;
+    top: 110px;
+    left: 410px;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* Tablet 768px и Mobile 430px - скрыт */
+@media (max-width: 768px) {
+    .header-container {
+        display: none !important;
+    }
+}
